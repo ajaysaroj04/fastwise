@@ -24,7 +24,7 @@ jobs:
           distribution: temurin
           java-version: 21
 
-            - name: Accept Android SDK licenses
+      - name: Accept Android SDK licenses
         run: yes | "$(ls -d $ANDROID_HOME/cmdline-tools/*/bin | sort -V | tail -1)/sdkmanager" --licenses > /dev/null || true
 
       - name: Install dependencies
